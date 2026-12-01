@@ -21,7 +21,7 @@ class AppStore {
     } catch {
       // ignore invalid storage
     }
-    return createDefaultState();
+    return createBlankState();
   }
 
   save() {
