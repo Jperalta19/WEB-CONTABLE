@@ -1,7 +1,7 @@
 import { createBlankState, createDefaultState } from '../data/defaultData.js';
 import { calculateQuoteTotals, calculateRecordAmounts, round2 } from './accountingEngine.js';
 
-const STORAGE_KEY = 'contafacil_registros_cotizaciones_v2';
+const STORAGE_KEY = 'contafacil_registros_cotizaciones_v3';
 
 class AppStore {
   constructor() {
