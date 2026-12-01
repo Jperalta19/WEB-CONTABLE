@@ -1,0 +1,13 @@
+{
+  "name": "contapro-suite-contable",
+  "version": "1.0.0",
+  "description": "ContaPro — Suite Contable Integral NIIF: Motor de partida doble, estados financieros, facturación, conciliación bancaria, activos fijos, nómina, impuestos, análisis financiero y academia contable.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/accountingEngine.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
